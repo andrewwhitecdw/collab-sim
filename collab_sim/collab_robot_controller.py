@@ -29,22 +29,15 @@
 
 
 
-# Standard library
-import os
-
 # Third-party
 import numpy as np
 import torch
 
 # CuRobo
-from curobo.geom.sdf.world import CollisionCheckerType
-from curobo.geom.types import WorldConfig
 from curobo.rollout.rollout_base import Goal
 from curobo.types.base import TensorDeviceType
 from curobo.types.math import Pose
-from curobo.types.robot import RobotConfig
 from curobo.types.state import JointState
-from curobo.util_file import get_robot_configs_path, get_world_configs_path, join_path, load_yaml
 from curobo.wrap.reacher.ik_solver import IKSolver, IKSolverConfig
 from curobo.wrap.reacher.mpc import MpcSolver, MpcSolverConfig
 
