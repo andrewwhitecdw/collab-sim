@@ -199,6 +199,7 @@ class CuroboManager():
 
     def compute_ik(self, eegoal_Pose_in_robotbase):
         """Compute inverse kinematics for the given end-effector goal pose."""
+        self.get_configs()  # ensure seed/retract configs reflect current state
         cu_ik_result = self.ik_solver_curobo.solve_single(
             eegoal_Pose_in_robotbase,
             retract_config=self.retract_config,
